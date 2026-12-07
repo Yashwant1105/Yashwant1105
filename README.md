@@ -149,19 +149,18 @@ Feel free to reach out for collaboration, interesting projects, or just to talk 
 <!--START_SECTION:waka-->
 
 ```rust
-From: 24 July 2024 - To: 04 December 2026
+From: 24 July 2024 - To: 05 December 2026
 
-Total Time: 404 hrs 58 mins
+Total Time: 409 hrs 12 mins
 
-Dart                 158 hrs 13 mins       >>>>>>>>>>---------------   38.65 %
-Java                 63 hrs 1 min          >>>>---------------------   15.39 %
-C++                  52 hrs 6 mins         >>>----------------------   12.73 %
-Python               46 hrs 36 mins        >>>----------------------   11.38 %
-JavaScript           26 hrs 31 mins        >>-----------------------   06.48 %
-HTML                 25 hrs 11 mins        >>-----------------------   06.15 %
-Text                 6 hrs 48 mins         -------------------------   01.66 %
-R                    4 hrs 28 mins         -------------------------   01.09 %
-Other                4 hrs 27 mins         -------------------------   01.09 %
+Dart                 158 hrs 13 mins       >>>>>>>>>>---------------   38.24 %
+Java                 63 hrs 1 min          >>>>---------------------   15.23 %
+C++                  52 hrs 6 mins         >>>----------------------   12.59 %
+Python               48 hrs 49 mins        >>>----------------------   11.80 %
+JavaScript           26 hrs 31 mins        >>-----------------------   06.41 %
+HTML                 25 hrs 11 mins        >>-----------------------   06.09 %
+Text                 6 hrs 48 mins         -------------------------   01.65 %
+Other                4 hrs 36 mins         -------------------------   01.11 %
 ```
 
 <!--END_SECTION:waka-->
