@@ -149,7 +149,7 @@ Feel free to reach out for collaboration, interesting projects, or just to talk 
 <!--START_SECTION:waka-->
 
 ```rust
-From: 24 July 2024 - To: 05 December 2026
+From: 24 July 2024 - To: 07 December 2026
 
 Total Time: 409 hrs 12 mins
 
